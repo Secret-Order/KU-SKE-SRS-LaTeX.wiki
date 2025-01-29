@@ -6,3 +6,4 @@ If there's any request for specific use cases, please open a discussion in this 
 
 ## Contents
 * [[Getting Started]]
+* [[Citations & Bibliography]]
