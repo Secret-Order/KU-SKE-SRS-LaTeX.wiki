@@ -40,3 +40,12 @@ In the file `document.tex` there should be a section where you can edit variable
 %% -----------------------------------
 ```
 Edit the values in the braces to correctly reflect them when building the document. Omit any variables unneeded.
+
+## Editing Contents
+Start add your own contents by modifying files within the **`body` directory**,
+each file represents each chapter and is ordered the same as original template.
+
+## Previewing & Building
+If you open the project workspace in Visual Studio Code, you will automatically run build on file changes.
+
+For other editors or if you're not using a workspace, use `latexmk` binary and customize the build arguments on your own. Also see how to use `latexmk` [here](https://mgeier.github.io/latexmk.html).
