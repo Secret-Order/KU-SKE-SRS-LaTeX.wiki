@@ -49,3 +49,7 @@ each file represents each chapter and is ordered the same as original template.
 If you open the project workspace in Visual Studio Code, you will automatically run build on file changes.
 
 For other editors or if you're not using a workspace, use `latexmk` binary and customize the build arguments on your own. Also see how to use `latexmk` [here](https://mgeier.github.io/latexmk.html).
+
+## Further Examples
+Check out some of the work using this template!
+* [KU Eater SRS](https://github.com/KU-Eater/KUEater-SRS)
